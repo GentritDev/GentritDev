@@ -1,115 +1,175 @@
 <div align="center">
+  <img src="https://avatars.githubusercontent.com/u/196219623?v=4" width="120" alt="Gentrit Ahmeti" />
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · gentritdev</sub></p>
-<h1>gentritdev</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
+  <h1>Hi, I'm Gentrit</h1>
 
-<p><a href="https://github.com/gentritdev">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/196219623?v=4" width="180" alt="gentritdev GitHub avatar" />
-</td>
-</tr>
-</table>
+  <h3>Computer Science Graduate · Software Engineering · AI/ML · Cloud</h3>
+
+  <p>
+    I build practical software and explore how AI and cloud technologies<br />
+    can solve real-world problems.
+  </p>
+
+  <p>
+    <a href="https://gentrit.me">Portfolio</a>
+    &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/gentrit/">LinkedIn</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/GentritDev">GitHub</a>
+  </p>
 </div>
 
-<h2>What teams can evaluate quickly</h2>
+---
+
+## About me
+
+I'm a Computer Science graduate from the University of Prishtina, based in Kosovo.
+
+I'm interested in building reliable applications across software engineering, AI/ML, and cloud computing.
+
+- Building full-stack applications with **Python and JavaScript/TypeScript**.
+- Exploring **AI/ML engineering**, RAG systems, and data-driven applications.
+- Working with **AWS, Docker, and Terraform** to understand cloud infrastructure and deployment.
+- Focused on writing practical code, learning through projects, and continuously improving my engineering skills.
+
+Currently strengthening my skills in **PyTorch, backend engineering, and production-oriented ML workflows**.
+
+## Tech stack
+
+**Languages**
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white" />
+</p>
+
+**Frontend & Backend**
+
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" />
+</p>
+
+**AI/ML & Data**
+
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" />
+</p>
+
+**Cloud & Tools**
+
+<p>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" />
+</p>
+
+## Selected projects
 
 <table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · JavaScript · Python · HTML</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>25 repositories · 6 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>219 contributions · 53 active days</p></td>
-</tr>
-</table>
-
-<p><sub>Building useful software and sharing the work in public.</sub></p>
-
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>25</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>6</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>219</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>3</strong><br /><sub>Followers</sub></td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/GentritDev/library-management-system">
+          AI-Powered Library Management System
+        </a>
+      </h3>
+      <p>
+        An AI-powered library management system developed as part of
+        the Ritech Internship 2025.
+      </p>
+      <sub>JavaScript · AI</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/GentritDev/find-event-platform">
+          FindEvent Platform
+        </a>
+      </h3>
+      <p>
+        An event discovery platform with payment integration,
+        built to help users find and explore events.
+      </p>
+      <sub>JavaScript · PayPal</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/GentritDev/distributed-chat-system">
+          Distributed Chat System
+        </a>
+      </h3>
+      <p>
+        A Java-based project exploring distributed systems
+        and communication between clients.
+      </p>
+      <sub>Java · Distributed Systems</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/GentritDev/restaurant-website">
+          Restaurant Website
+        </a>
+      </h3>
+      <p>
+        A website project focused on building a web presence
+        for a restaurant.
+      </p>
+      <sub>HTML · Web Development</sub>
+    </td>
+  </tr>
 </table>
 
 <p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=gentritdev"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=gentritdev&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F196219623%3Fv%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=gentritdev&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F196219623%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="gentritdev GitHub proof metrics" />
-</picture></a>
+  <a href="https://github.com/GentritDev?tab=repositories">
+    View all repositories →
+  </a>
 </p>
 
-<h2>Selected work</h2>
-
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=gentritdev&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F196219623%3Fv%3D4&repos=gentritdev%2Frestaurant-website%2Cgentritdev%2Ffind-event-platform%2Cgentritdev%2Fdistributed-chat-system%2Cgentritdev%2Flibrary-management-system&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=gentritdev&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F196219623%3Fv%3D4&repos=gentritdev%2Frestaurant-website%2Cgentritdev%2Ffind-event-platform%2Cgentritdev%2Fdistributed-chat-system%2Cgentritdev%2Flibrary-management-system&v=recruiter-projects-1&mode=dark" width="100%" alt="gentritdev selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/GentritDev/restaurant-website">restaurant-website</a></h3>
-<p>A selected public project.</p>
-<p><sub>HTML · ⭐ 3 · 🍴 1</sub></p>
-<p><a href="https://github.com/GentritDev/restaurant-website">Read the repository →</a></p>
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/GentritDev/find-event-platform">find-event-platform</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 1</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/GentritDev/distributed-chat-system">distributed-chat-system</a></h3><p>A selected public project.</p><p><sub>Java · ⭐ 1</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/GentritDev/library-management-system">library-management-system</a></h3><p>AI-powered library management system - Ritech Internship 2025</p><p><sub>JavaScript · ⭐ 1</sub></p></td>
-</tr>
-</table>
-
-<h2>Technical toolkit</h2>
+## GitHub activity
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=gentritdev&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F196219623%3Fv%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=gentritdev&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F196219623%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="gentritdev technology stack" />
-</picture>
+  <picture>
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://www.gitskins.com/api/section/heatmap?username=gentritdev&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F196219623%3Fv%3D4&v=activity-2&mode=light"
+    />
+    <img
+      src="https://www.gitskins.com/api/section/heatmap?username=gentritdev&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F196219623%3Fv%3D4&v=activity-2&mode=dark"
+      width="100%"
+      alt="GitHub contribution activity"
+    />
+  </picture>
 </p>
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>41% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>22% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>8% of public code</sub></td>
-<td width="20%" align="center"><strong>Java</strong><br /><sub>8% of public code</sub></td>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>8% of public code</sub></td>
-</tr>
-</table>
+---
 
-<h2>Consistency signal</h2>
+<div align="center">
+  <h3>Let's build something useful.</h3>
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=gentritdev&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F196219623%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=gentritdev&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F196219623%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="gentritdev contribution activity" />
-</picture>
-</p>
+  <p>
+    Open to junior software engineering opportunities,
+    meaningful projects, and collaboration.
+  </p>
 
-<hr />
-
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/gentritdev">GitHub</a></td>
-</tr>
-</table>
-
-<p align="center"><sub>gentritdev · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=gentritdev">GitSkins</a></sub></p>
+  <a href="https://gentrit.me">gentrit.me</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/gentrit/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/GentritDev">GitHub</a>
+</div>
